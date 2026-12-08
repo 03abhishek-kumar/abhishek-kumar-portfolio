@@ -2,7 +2,7 @@
 
 Personal portfolio showcasing my software engineering journey, full-stack projects, AI-powered applications and technical leadership.
 
-Built with **Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Three.js / React Three Fiber · GSAP ScrollTrigger · Lenis**.
+Built with **Next.js 16 · React 19 · TypeScript · Tailwind CSS v4**.
 
 ## Run locally
 
@@ -33,9 +33,11 @@ All content lives in `src/content/`:
 | `projects.ts` | Case studies (problem, what I built, challenges, stack, links) |
 | `skills.ts` | Skill groups and honest levels (core / working / exploring) |
 | `milestones.ts` | Recognition and milestones |
-| `process.ts` | "Beyond writing code." steps |
 
 ### Placeholders to fill
+
+- **Portrait**: add `public/portrait.png` (a cut-out PNG with a transparent background works best). It appears behind your name in the hero automatically.
+- **Project screenshots**: add images under `public/projects/` and set `image: "/projects/<name>.png"` on a project in `projects.ts`. Without one, a typographic card is shown.
 
 - **Resume**: put your PDF in `public/` (e.g. `public/Abhishek-Kumar-Resume.pdf`) and set `resumeUrl: "/Abhishek-Kumar-Resume.pdf"` in `profile.ts`. Until then the button says "Request resume" and opens an email.
 - **Site URL**: set `NEXT_PUBLIC_SITE_URL` (or `siteUrl` in `profile.ts`) after deploying; it's used for metadata, Open Graph, sitemap and robots.

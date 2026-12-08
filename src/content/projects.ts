@@ -4,8 +4,8 @@
  * or the brief. No metrics, user counts or demo links are invented.
  */
 
-export type ProjectVisual = "eduvantix" | "viva" | "bouncer" | "bhojango" | "health";
-export type ProjectDiagram = "viva" | "bouncer";
+export type ProjectVisual = "eduvantix" | "viva" | "bhojango" | "health";
+export type ProjectDiagram = "viva";
 
 export type Project = {
   id: string;
@@ -18,6 +18,8 @@ export type Project = {
   /** Accent hue used by the card visual and case study. */
   accent: string;
   visual: ProjectVisual;
+  /** Optional screenshot in /public, e.g. "/projects/bhojango.png". Without it a typographic mock is shown. */
+  image?: string;
   flagship?: boolean;
   problem: string;
   summary: string;
@@ -127,53 +129,8 @@ export const projects: Project[] = [
     note: "Built inside the Eduvantix product, so no public repository.",
   },
   {
-    id: "bouncer",
-    index: "03",
-    title: "Bouncer",
-    tagline: "The access reviewer agent whose most important skill is not revoking.",
-    categories: ["Security", "Backend Engineering", "Hackathon"],
-    year: "2026",
-    role: "Team contributor",
-    accent: "#5eead4",
-    visual: "bouncer",
-    problem:
-      "Database access piles up: people leave, roles linger, service accounts lose owners. But a naive “unused for 90 days → revoke” script can break a critical job, like a quarterly payments run that only touches its access four times a year.",
-    summary:
-      "An agent that reviews PostgreSQL access, separates flagging suspicious access from deciding what to do about it, prepares a least-privilege cleanup plan, and stops for human approval before anything destructive runs.",
-    built: [
-      "Six flagging rules (left the company, unowned superuser, unowned role, orphaned service account, stale, never used). A flag means “look closer”, never “revoke”.",
-      "Context-aware decisions (KEEP / REVOKE / HOLD) using the HR roster, usage history, ownership, service dependencies and blast radius.",
-      "Generated revoke and rollback SQL plans, linted and simulated in a sandbox before execution.",
-      "Separate read-only and revoker tool paths, with approval checkpoints in front of every destructive action.",
-      "My exploration focused on PostgreSQL roles and permissions, the Docker Compose environment, access-usage and HR-roster data, and service dependencies.",
-    ],
-    challenges: [
-      {
-        title: "Flagging ≠ revoking",
-        body: "The key case: a service account unused for 91 days looks stale, but a critical quarterly reconciliation job depends on it. Bouncer puts it on HOLD instead of breaking production.",
-      },
-      {
-        title: "Least privilege, not all-or-nothing",
-        body: "An active employee with a DELETE grant they never used keeps their other access and loses only DELETE.",
-      },
-      {
-        title: "Safety by design",
-        body: "The sandbox has no network path to the database, so the dry run was redesigned as a local simulation instead of working around the restriction.",
-      },
-    ],
-    highlights: [
-      { label: "Decisions", value: "KEEP · REVOKE · HOLD" },
-      { label: "Safety", value: "Human approval gates" },
-      { label: "Env", value: "PostgreSQL · Docker Compose" },
-    ],
-    diagram: "bouncer",
-    stack: ["PostgreSQL", "Docker Compose", "Python", "MCP", "Shell"],
-    links: { github: "https://github.com/arenforge/bouncer-the-access-reviewer-agent" },
-    note: "Team project. I'm one of several contributors to the repository.",
-  },
-  {
     id: "bhojango",
-    index: "04",
+    index: "03",
     title: "BhojanGo",
     tagline: "A full-stack food-ordering product, from menu to doorstep.",
     categories: ["Product Development", "Full-Stack"],
@@ -216,7 +173,7 @@ export const projects: Project[] = [
   },
   {
     id: "health-metrics",
-    index: "05",
+    index: "04",
     title: "Health Metrics Calculator",
     tagline: "Health indicators, presented as risk bands people can read.",
     categories: ["HealthTech", "Web Development"],

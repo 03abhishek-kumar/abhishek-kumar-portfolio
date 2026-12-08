@@ -16,33 +16,17 @@ export default function OgImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 72,
-          background: "#060608",
-          color: "#ededf0",
-          position: "relative",
+          background: "#070707",
+          color: "#f2f2f2",
         }}
       >
-        {/* chrome orb suggestion */}
-        <div
-          style={{
-            position: "absolute",
-            right: 60,
-            top: 70,
-            width: 420,
-            height: 420,
-            borderRadius: 9999,
-            background:
-              "radial-gradient(circle at 35% 30%, #ffffff 0%, #c7ccff 12%, #5b5fd6 45%, #1a1a28 75%, #060608 100%)",
-            boxShadow: "0 0 160px 20px rgba(124,140,255,0.25)",
-          }}
-        />
-        <div style={{ display: "flex", fontSize: 22, letterSpacing: 4, color: "#a1a1ad", textTransform: "uppercase" }}>
-          Software Engineer / Full-Stack / Tech Lead
+        <div style={{ display: "flex", fontSize: 24, letterSpacing: 2, color: "#e3121f", textTransform: "uppercase" }}>
+          Software engineer / Full-stack / AI products
         </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 132, fontWeight: 700, letterSpacing: -6, lineHeight: 0.9 }}>ABHISHEK</div>
-          <div style={{ fontSize: 132, fontWeight: 700, letterSpacing: -6, lineHeight: 0.9, paddingLeft: 120 }}>KUMAR</div>
-          <div style={{ display: "flex", marginTop: 36, fontSize: 36, color: "#ededf0" }}>
-            Building products that solve <span style={{ color: "#7c8cff", marginLeft: 10 }}>real problems.</span>
+        <div style={{ display: "flex", flexDirection: "column", fontSize: 190, fontWeight: 600, letterSpacing: -12, lineHeight: 0.85 }}>
+          <div>Abhishek</div>
+          <div style={{ display: "flex" }}>
+            Kumar<span style={{ color: "#e3121f" }}>.</span>
           </div>
         </div>
       </div>

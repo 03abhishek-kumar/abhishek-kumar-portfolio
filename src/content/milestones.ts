@@ -35,7 +35,7 @@ export const milestones: Milestone[] = [
   },
   {
     title: "Hackathon-oriented engineering",
-    detail: "Smart India Hackathon problem-statement research and pitch preparation; contributor to the Bouncer access-review agent.",
+    detail: "Smart India Hackathon problem-statement research and pitch preparation.",
     kind: "engineering",
   },
   {

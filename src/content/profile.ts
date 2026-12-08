@@ -23,7 +23,7 @@ export const profile = {
     "I'm a software developer and product builder focused on full-stack engineering, AI-powered systems, and turning ambitious ideas into real-world products, from architecture to production.",
 
   /** Short status line shown in the hero + footer. */
-  currently: "Building Eduvantix at DatamindsX",
+  currently: "Building Eduvantix at DatamindX",
 
   location: "Bengaluru, India",
   timezone: "Asia/Kolkata",
@@ -64,8 +64,7 @@ export type Profile = typeof profile;
 /** Section anchors used by the nav. Order = nav order. */
 export const navLinks = [
   { id: "work", label: "Work" },
-  { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
-  { id: "skills", label: "Skills" },
+  { id: "process", label: "Process" },
   { id: "contact", label: "Contact" },
 ] as const;

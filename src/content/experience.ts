@@ -17,7 +17,7 @@ export type ExperienceItem = {
 export const experience: ExperienceItem[] = [
   {
     role: "Tech Lead / Software Developer",
-    organization: "DatamindsX (DMX Academy)",
+    organization: "DatamindX",
     orgNote: "Product subsequently rebranded as Eduvantix",
     period: "Ongoing",
     summary:
